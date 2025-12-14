@@ -1,7 +1,8 @@
-// app/layout.jsx
+import './globals.css'
+
 export const metadata = {
-  title: 'CV | Sebastián Benítez',
-  description: 'CV profesional de Sebastián Benítez',
+  title: 'Sebastián Benítez | CV Ingeniería de Sistemas – Cali',
+  description: 'Estudiante de Ingeniería de Sistemas en Cali. Experiencia en inventarios, asistencia administrativa y tecnologías web. Perfil profesional actualizado y bilingüe.',
 };
 
 export default function RootLayout({ children }) {
